@@ -661,7 +661,7 @@ MonoBehaviour:
   musicSource: {fileID: 1109197436}
   sfxSource: {fileID: 1109197435}
   backgroundMusic: {fileID: 0}
-  stumbleSound: {fileID: 8300000, guid: 9bd44ab111af7da4ebe4c69a832e7532, type: 3}
+  stumbleSound: {fileID: 8300000, guid: f6febf4ed40be4f38ae5e9bf5e53fd73, type: 3}
 --- !u!4 &1109197438
 Transform:
   m_ObjectHideFlags: 0
